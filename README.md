@@ -1,69 +1,113 @@
-# Santiago Diaz-Londono | Finance Portfolio
+# Santiago Diaz-Londono | Finance & Analytics Portfolio
 
-Personal portfolio website showcasing finance, valuation, financial modeling, and data analysis projects.
+**Rutgers Business School · Finance & Management · Class of 2027**
 
-## Live Portfolio
+[Live Portfolio](https://santidiazlondono.github.io/) · [Resume (PDF)](./resume.pdf) · [GitHub Profile](https://github.com/santidiazlondono)
 
-Visit the site: **https://santidiazlondono.github.io**
+---
 
-## About
+## About Me
 
-I am a Finance student at Rutgers Business School with interests in financial analysis, valuation, capital markets, corporate finance, and data-driven decision making.
+I am a Finance and Management student at Rutgers Business School, graduating in May 2027. My interests include corporate finance, investment analysis, capital markets, financial risk management, and data-driven decision-making.
 
-This repository contains the source code for my personal portfolio website and highlights selected finance and analytics projects.
+This portfolio brings together my academic project work in financial statement analysis, financial modeling, and derivatives. My goal is to connect financial theory with practical analysis, interpret model outputs, and communicate findings clearly through Excel models and Tableau dashboards.
 
-## Featured Projects
+## Project Portfolio
 
-### Financial Statement Analysis in Tableau
-Analyzed financial statements and key ratios using Tableau, including profitability, asset efficiency, leverage, and return measures.
+Three project repositories organize seven academic analyses across finance and analytics.
 
-**Project Repository:**  
-https://github.com/santidiazlondono/tableau-financial-statement-analysis
+| Project | Focus | Tools | Repository |
+| --- | --- | --- | --- |
+| **Financial Statement Analysis in Tableau** | Profitability, operating efficiency, financial leverage, industry benchmarking | Tableau, Excel | [Explore project](https://github.com/santidiazlondono/tableau-financial-statement-analysis) |
+| **Corporate Finance & Investment Analysis** | Financial forecasting, discounted cash flow, capital budgeting | Excel | [Explore project](https://github.com/santidiazlondono/corporate-finance-investment-analysis) |
+| **Derivatives Pricing, Hedging & Financial Risk Management** | Futures, options, swaps, FX exposure, quantitative hedging | Excel | [Explore project](https://github.com/santidiazlondono/derivatives-risk-analysis) |
 
-### Derivatives Pricing, Hedging & Risk Analysis
-Completed two Excel-based academic projects at Rutgers Business School focused on futures markets, commodity pricing, hedging strategies, and financial risk management.
+### 1. Financial Statement Analysis in Tableau
 
-**Project 1: Futures Pricing & Commodity Risk Analysis **
-- Analyzed futures contracts, commodity pricing, and margin requirements.
-- Evaluated financial positions and potential gains or losses using Excel-based calculations.
+An interactive financial analytics project using company balance-sheet and income-statement data to compare financial performance across companies, industries, and reporting periods.
 
-**Project 2: Hedging & Risk Analysis **
-- Analyzed hedging strategies designed to reduce commodity price exposure.
-- Applied quantitative methods, including regression analysis, to evaluate hedge ratios and risk exposure.
-- Calculated futures contract requirements to assess hedging effectiveness.
+**Key analyses and techniques**
 
-**Project Repository:**  
-https://github.com/santidiazlondono/derivatives-risk-analysis
+- Financial ratio analysis: return on equity (ROE), profit margin, asset turnover, and financial leverage.
+- Company and industry comparisons using sales, total assets, and profitability measures.
+- Industry median benchmarks using Tableau FIXED level-of-detail (LOD) expressions.
+- Calculated fields, filtering, comparative visualizations, and summary dashboards to communicate financial trends.
 
-## Skills Highlighted
+**Deliverables:** Packaged Tableau workbook, financial data extract, and supporting documentation.
 
-- Microsoft Excel
-- Financial Modeling & Forecasting
-- Financial Statement Analysis
-- Investment Analysis
-- Corporate Finance
-- Derivatives & Futures Markets
-- Hedging & Risk Management
-- Quantitative Financial Analysis
-- Tableau & Data Visualization
-- Financial Research
+[View repository and Tableau workbook](https://github.com/santidiazlondono/tableau-financial-statement-analysis)
 
+### 2. Corporate Finance & Investment Analysis
 
-## Repository Structure
+Two Excel-based case studies applying forecasting, time-value-of-money analysis, and capital investment evaluation to corporate financial decisions.
+
+| Case study | Analytical approach |
+| --- | --- |
+| **BMW — Financial Forecasting & Discounted Cash Flow Analysis** | Vehicle-category sales and pricing projections, revenue and operating expenses, and discounted profitability per vehicle. |
+| **ARCO — Capital Budgeting & Investment Analysis** | After-tax project cash flows, MACRS depreciation, working capital, net present value (NPV), internal rate of return (IRR), payback period, and profitability index. |
+
+The case studies illustrate how assumptions about future cash flows and required returns affect profitability and capital allocation decisions. The BMW analysis evaluates vehicle-level economics rather than enterprise value.
+
+**Deliverables:** Two Excel financial models and case-study documentation.
+
+[View corporate finance repository](https://github.com/santidiazlondono/corporate-finance-investment-analysis)
+
+### 3. Derivatives Pricing, Hedging & Financial Risk Management
+
+Four Excel-based analyses applying financial mathematics and quantitative methods to derivative valuation and market risk exposure.
+
+| Analysis | Analytical approach |
+| --- | --- |
+| **Commodity Derivatives & Futures Pricing** | Cost-of-carry pricing, commodity exposure, futures contracts, margin requirements, and arbitrage relationships. |
+| **Quantitative Risk Management & Hedging** | Basis risk, regression, correlation, minimum-variance hedge ratios, and futures contract sizing. |
+| **Interest Rate Derivatives & Swap Valuation** | Forward rate agreements, SOFR-based rates, fixed and floating cash flows, interest rate and equity swaps. |
+| **Equity Options Pricing & FX Analysis** | Black–Scholes and binomial option pricing, implied volatility, delta, currency forwards and options. |
+
+The analyses explore how valuation assumptions and hedging instruments affect exposure to commodity prices, interest rates, equity prices, and exchange rates.
+
+**Deliverables:** Four Excel workbooks and project documentation.
+
+[View derivatives and risk management repository](https://github.com/santidiazlondono/derivatives-risk-analysis)
+
+## Technical Skills
+
+| Area | Skills demonstrated in this portfolio |
+| --- | --- |
+| Financial modeling | Financial forecasting, discounted cash flows, scenario assumptions, cash flow projections |
+| Corporate finance | Capital budgeting, NPV, IRR, depreciation, working capital, profitability analysis |
+| Capital markets | Futures and forwards, options, interest rate and equity swaps, FX derivatives |
+| Quantitative analysis | Regression, correlation, volatility estimation, optimal hedge ratios |
+| Financial analytics | Financial statements, ratio analysis, industry benchmarking, data interpretation |
+| Tools | Microsoft Excel, Tableau, calculated fields, LOD expressions, dashboard visualization |
+
+## How to Explore the Portfolio
+
+1. Visit the [live portfolio website](https://santidiazlondono.github.io/) for an overview of my background and projects.
+2. Open a project repository to review its methodology, documentation, and files.
+3. Download the Excel workbooks to inspect the models or open the packaged `.twbx` file in Tableau to explore the interactive analysis.
+4. Review my [resume](./resume.pdf) for additional academic and professional experience.
+
+## About This Repository
+
+This repository hosts my personal portfolio website using GitHub Pages. The analytical workbooks and project documentation are organized in the separate repositories linked above.
 
 ```text
 santidiazlondono.github.io/
-├── index.html
-├── README.md
-├── profile.jpg
-└── resume.pdf
+├── index.html       # Portfolio website
+├── README.md        # Portfolio overview and project index
+├── profile1.jpg     # Profile photograph
+├── resume.pdf       # PDF resume
+├── resume.docx      # Word resume
+└── pages.yml        # Repository configuration file
 ```
 
-## Purpose
+## Academic Context
 
-This website serves as a portfolio for academic and independently developed finance and analytics projects. It is intended to provide a concise view of my technical skills, project work, and professional interests.
+These projects are educational case studies associated with my finance coursework. Course-provided data, templates, and reference solutions are distinguished from original analysis where applicable. Model outputs depend on case assumptions and are intended for educational purposes, not investment recommendations.
 
 ---
 
 **Santiago Diaz-Londono**  
-Rutgers Business School | Finance
+Rutgers Business School | Finance & Management | Expected May 2027
+
+[Portfolio Website](https://santidiazlondono.github.io/) · [Resume](./resume.pdf) · [GitHub](https://github.com/santidiazlondono)
